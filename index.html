@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#401326">
+<title>یلدا فال | شب شعر و دوستی</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap');
+/* فونت جایگزین برای دستگاه‌هایی که فونت وب بارگذاری نمی‌شود */
+:root{--wine:#401326;--red:#a92845;--ruby:#e34c62;--green:#17634a;--mint:#dff3e6;--gold:#e8c77a;--cream:#fff8e9;--ink:#392532;--muted:#927d82;--shadow:0 18px 55px #2b10251c}
+*{box-sizing:border-box}body{margin:0;font-family:Vazirmatn,'Noto Naskh Arabic','Noto Sans Arabic',Tahoma,sans-serif;background:radial-gradient(circle at 10% 5%,#f7d8d0 0,transparent 28%),radial-gradient(circle at 95% 35%,#d9eddb 0,transparent 25%),#fff9ef;color:var(--ink);min-height:100vh}
+button,input{font:inherit}button{cursor:pointer;border:0}.app{max-width:1160px;margin:auto;padding:20px 22px 60px;position:relative;overflow:hidden}
+.decor{position:fixed;z-index:-1;font-size:clamp(50px,9vw,110px);opacity:.12;pointer-events:none;filter:saturate(.8)}.d1{top:12%;left:1%}.d2{top:68%;right:1%}.d3{top:42%;left:3%;font-size:65px}
+header{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 0 25px}.brand{display:flex;align-items:center;gap:12px}.logo{width:50px;height:50px;border-radius:17px;background:linear-gradient(145deg,#e85b68,#8d1d3d);display:grid;place-items:center;font-size:27px;box-shadow:0 8px 20px #9b244333}.brand h1{font-size:22px;margin:0;color:var(--wine)}.brand small{color:var(--muted);font-size:11px}.header-actions{display:flex;gap:9px;align-items:center}.pill{border-radius:999px;padding:10px 15px;background:#fff;box-shadow:0 4px 15px #3c14200c;color:var(--wine);font-weight:700;font-size:13px}.stars{color:#a76c09;background:#fff3ce}.hero{background:linear-gradient(90deg,rgba(49,12,31,.96) 0%,rgba(64,19,38,.88) 48%,rgba(22,65,49,.38) 100%),url('assets/yalda-hero.png') center/cover no-repeat;color:white;border-radius:30px;padding:clamp(25px,5vw,55px);position:relative;overflow:hidden;box-shadow:var(--shadow);min-height:280px}.hero:after{content:"";position:absolute;width:270px;height:270px;border:1px solid #ffffff25;border-radius:50%;left:-70px;top:-100px;box-shadow:0 0 0 25px #ffffff08,0 0 0 55px #ffffff06}.hero-content{position:relative;z-index:1;max-width:650px}.eyebrow{color:#f3d994;font-size:13px;font-weight:700}.hero h2{font-size:clamp(30px,5.2vw,50px);line-height:1.55;margin:12px 0;font-weight:900;letter-spacing:-.6px;text-shadow:0 3px 18px #16071366}.hero p{color:#fff3ec;line-height:2.15;margin:0 0 22px;text-shadow:0 2px 10px #16071366}.primary{background:linear-gradient(120deg,#f6d88e,#e9b957);color:#4b1b2b;border-radius:14px;padding:13px 22px;font-weight:900;box-shadow:0 8px 22px #12081028}.hero-fruit{display:none}
+.section-head{display:flex;align-items:end;justify-content:space-between;margin:32px 0 15px;gap:10px}.section-head h3{margin:0;color:var(--wine);font-size:20px}.section-head span{font-size:12px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.feature{background:#fff;border:1px solid #f1e7db;border-radius:21px;padding:20px;box-shadow:0 8px 25px #3c14200a;min-height:145px;transition:.2s}.feature:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.feature{cursor:pointer}
+button:focus-visible,.feature:focus-visible{outline:3px solid #e8c77a;outline-offset:3px}.feature .emoji{font-size:30px}.feature h4{margin:10px 0 5px;color:var(--wine)}.feature p{font-size:12px;color:var(--muted);line-height:1.8;margin:0}
+.panel{display:none;background:#fff;border:1px solid #f1e7db;border-radius:24px;padding:clamp(18px,4vw,30px);box-shadow:var(--shadow);margin-top:22px}.panel.active{display:block;animation:rise .3s ease}@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.panel h3{margin:0 0 8px;color:var(--wine)}.muted{color:var(--muted);font-size:13px;line-height:1.9}.field{display:flex;flex-direction:column;gap:7px;margin:15px 0}.field label{font-size:13px;font-weight:700}.field input{border:1px solid #eadbd7;border-radius:13px;padding:13px;background:#fffcf8;outline:none}.field input:focus{border-color:#b94b60;box-shadow:0 0 0 3px #b94b6014}.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:14px}.secondary{background:#f8edf0;color:#7a2440;border-radius:13px;padding:12px 17px;font-weight:700}.green{background:#e5f4e9;color:#176044;border-radius:13px;padding:12px 17px;font-weight:700}
+.fortune-wrap{display:grid;grid-template-columns:1fr .85fr;gap:20px;align-items:center;margin-top:18px}.fortune-card{background:linear-gradient(145deg,#fff8e8,#f8e8d5);border:1px solid #e6c98f;border-radius:22px;padding:25px;text-align:center;position:relative;overflow:hidden}.fortune-card:before{content:"✦  ❧  ✦";color:#bb8a3c;letter-spacing:8px}.fortune-card h4{color:#8e263e;margin:13px 0}.poem{font-size:18px;line-height:2.1;color:#4d2838;font-weight:700;white-space:pre-line}.meaning{line-height:2;color:#705b5e;font-size:13px}.fortune-art{font-size:76px;margin:12px}.fortune-actions{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:15px}.fortune-actions button{padding:10px 14px;border-radius:12px;font-weight:700;background:#fff;color:#7b2540;border:1px solid #efd9d5}\n.fortune-search{margin:18px 0;padding:16px;border:1px solid #f0e2d9;border-radius:18px;background:#fffcf8}.fortune-search input{width:100%;border:1px solid #eadbd7;border-radius:12px;padding:13px;background:#fff;outline:none}.search-results{display:grid;gap:8px;margin-top:12px}.search-result{width:100%;text-align:right;background:#fff;border:1px solid #f0e5df;border-radius:12px;padding:12px;color:#553044;line-height:1.9}.search-result:hover{border-color:#c98c78;background:#fff8f1}.poem-preview{font-size:17px;line-height:2;color:#4d2838;font-weight:700;white-space:pre-line}.poem-full{display:none;font-size:17px;line-height:2.2;color:#4d2838;font-weight:700;white-space:pre-line;margin-top:10px;padding-top:12px;border-top:1px dashed #d9bd8a}.poem-full.open{display:block}.expand-poem{margin-top:12px;background:#f8edf0;color:#7a2440;border-radius:12px;padding:10px 15px;font-weight:800}
+.game-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:15px}.game{padding:17px;border-radius:18px;background:#fff8ee;border:1px solid #f1e4d5}.game h4{margin:4px 0 8px}.game p{font-size:12px;color:var(--muted);line-height:1.8}.game button{background:#17634a;color:#fff;border-radius:10px;padding:9px 13px}
+.friend-list{display:flex;flex-direction:column;gap:9px;margin-top:12px}.friend{display:flex;justify-content:space-between;align-items:center;background:#fff8f1;border-radius:13px;padding:12px 14px;font-size:13px}
+.nav{display:flex;gap:8px;flex-wrap:wrap;margin:23px 0 4px}.nav button{background:#fff;border:1px solid #f0e5df;color:#714456;border-radius:999px;padding:10px 15px;font-size:12px;font-weight:700}.nav button.selected{background:#401326;color:#fff;border-color:#401326}
+footer{text-align:center;color:#a38d8e;font-size:11px;margin:35px 0 0;line-height:2}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#351327;color:#fff;padding:12px 18px;border-radius:13px;box-shadow:var(--shadow);display:none;z-index:10;font-size:13px}
+@media(max-width:720px){.grid{grid-template-columns:1fr 1fr}.fortune-wrap{grid-template-columns:1fr}.hero-fruit{opacity:.35;left:0}.header-actions .pill:first-child{display:none}}
+@media(max-width:460px){.grid,.game-grid{grid-template-columns:1fr}.app{padding:12px}.brand h1{font-size:18px}.hero{border-radius:22px}}
+</style>
+</head>
+<body>
+<div class="decor d1">🍉</div><div class="decor d2">🍎</div><div class="decor d3">✦</div>
+<div class="app">
+<header>
+ <div class="brand"><div class="logo">🍉</div><div><h1>یلدا فال</h1><small>شبی برای شعر، دوستی و آرزوهای قشنگ</small></div></div>
+ <div class="header-actions"><div class="pill stars">⭐ <b id="starCount">۰</b> ستاره</div><button class="pill" onclick="showPanel('account')">👤 <span id="userLabel">ورود / ثبت‌نام</span></button></div>
+</header>
+<section class="hero">
+ <div class="hero-content"><div class="eyebrow">✦ بلندترین شب سال، پر از قصه‌های شیرین ✦</div><h2>یه فال بگیر،<br>یه آرزو کن! 🍎</h2><p>برای خودت یا کسی که دوستش داری فال حافظ بگیر، کارت قشنگش رو بساز و شادی یلدا رو با دوستات قسمت کن.</p><button class="primary" onclick="showPanel('fal')">شروع فال گرفتن ✨</button></div>
+ <div class="hero-fruit">🍉</div>
+</section>
+<nav class="nav">
+ <button class="selected" data-panel="home" onclick="showPanel('home')">🏠 خانه</button>
+ <button data-panel="fal" onclick="showPanel('fal')">📜 فال حافظ</button>
+ <button data-panel="friends" onclick="showPanel('friends')">💌 دوستان</button>
+ <button data-panel="games" onclick="showPanel('games')">🎮 بازی‌ها</button>
+ <button data-panel="guide" onclick="showPanel('guide')">❔ راهنما</button>
+ <button data-panel="account" onclick="showPanel('account')">👤 حساب من</button>
+</nav>
+<section id="home" class="panel active">
+ <div class="section-head"><h3>از کجا شروع کنیم؟</h3><span>حال‌وهوای یلدایی روشنه 🍂</span></div>
+ <div class="grid">
+  <article class="feature" onclick="showPanel('fal')"><div class="emoji">📜</div><h4>فال حافظ</h4><p>اسم خودت یا دوستت رو بنویس و یک فال شانسی بگیر.</p></article>
+  <article class="feature" onclick="showPanel('friends')"><div class="emoji">💌</div><h4>دعوت دوستان</h4><p>لینک یلدا فال رو بفرست و دوستات رو به جشن دعوت کن.</p></article>
+  <article class="feature" onclick="showPanel('games')"><div class="emoji">🎲</div><h4>بازی یلدایی</h4><p>معما حل کن، شعر رو حدس بزن و ستاره جمع کن.</p></article>
+ </div>
+ <div class="section-head"><h3>حال خوب امشب</h3><span>یک یادآوری کوچولو</span></div>
+ <div class="feature" style="background:linear-gradient(120deg,#e7f4e8,#fff8e9);"><div class="emoji">🌙</div><h4>بلندترین شب هم صبح می‌شود</h4><p>یلدا بهانه‌ایه برای کنار هم بودن، مهربونی و ساختن خاطره‌های قشنگ.</p></div>
+</section>
+<section id="fal" class="panel">
+ <h3>📜 فال حافظ بگیر</h3><p class="muted">نیت کن و بگو این فال برای چه کسیه. بعد روی دکمه بزن تا یک کارت فال یلدایی برات آماده کنیم.</p>
+ <div class="field"><label for="forWhom">این فال برای کیه؟</label><input id="forWhom" maxlength="35" placeholder="مثلاً: برای خودم، سارا، مامان..." /></div>
+ <button class="primary" onclick="getFortune()">🍎 نیت کردم، فال بده!</button>
+ <div class="fortune-search">
+  <label for="fortuneSearch" style="display:block;font-weight:800;margin-bottom:8px">🔎 جست‌وجو در فال‌های موجود</label>
+  <input id="fortuneSearch" type="search" placeholder="بخشی از شعر یا تعبیر را بنویس..." oninput="searchFortunes()" />
+  <div id="fortuneSearchResults" class="search-results"><p class="muted">برای پیدا کردن شعر، کلمه‌ای از آن را جست‌وجو کن.</p></div>
+ </div>
+ <div id="fortuneResult"></div>
+</section>
+<section id="friends" class="panel">
+ <h3>💌 دوستاتو به یلدا فال دعوت کن</h3><p class="muted">اسم دوستت رو اضافه کن یا لینک دعوت رو براش بفرست. در این نسخه، دعوت‌ها روی همین مرورگر ذخیره می‌شن.</p>
+ <div class="field"><label for="friendName">اسم دوست</label><input id="friendName" maxlength="35" placeholder="اسم دوستت رو بنویس..." /></div>
+ <div class="actions"><button class="primary" onclick="addFriend()">افزودن دوست + ⭐</button><button class="secondary" onclick="shareInvite()">اشتراک‌گذاری لینک دعوت</button></div>
+ <div class="section-head"><h3>لیست دوستان</h3><span id="friendTotal">۰ دوست</span></div><div id="friendList" class="friend-list"><p class="muted">هنوز دوستی اضافه نکردی.</p></div>
+</section>
+<section id="games" class="panel">
+ <h3>🎮 شهربازی شب یلدا</h3><p class="muted">سه بازی واقعی و تعاملی! جواب بده، کارت‌ها رو جفت کن و رکورد خودت رو بساز.</p>
+ <div class="game-grid">
+  <div class="game"><div class="emoji">🧠</div><h4>مسابقه اطلاعات یلدا</h4><p>به سؤال‌های چندگزینه‌ای جواب بده و امتیاز بگیر.</p><div id="quizArea"><button onclick="startQuiz()">شروع مسابقه</button></div></div>
+  <div class="game"><div class="emoji">🃏</div><h4>بازی حافظه</h4><p>کارت‌ها رو برگردون و جفت‌های یکسان رو پیدا کن.</p><div id="memoryArea"><button onclick="startMemory()">شروع بازی</button></div></div>
+  <div class="game"><div class="emoji">🔤</div><h4>کلمه‌ی به‌هم‌ریخته</h4><p>حروف قاطی‌شده رو مرتب کن و کلمه یلدایی رو حدس بزن.</p><div id="wordArea"><button onclick="startWord()">شروع حدس کلمه</button></div></div>
+  <div class="game"><div class="emoji">🏆</div><h4>جایزه‌ها و رکورد</h4><p>با بازی کردن ستاره جمع کن. هر مرحله فقط یک بار جایزه دارد.</p><p id="gameStats" class="muted"></p></div>
+ </div>
+</section>
+<section id="guide" class="panel">
+ <h3>❔ راهنمای یلدا فال</h3>
+ <p class="muted">به جشن یلدایی خودت خوش اومدی! از این راهنما برای آشنایی با بخش‌های سایت استفاده کن.</p>
+ <div class="game-grid">
+  <div class="game"><h4>📜 چطور فال بگیرم؟</h4><p>وارد بخش «فال حافظ» شو، نام کسی که فال برای اوست بنویس و دکمه «نیت کردم، فال بده» را بزن. اول تعبیر و سپس شعر را می‌بینی. برای خواندن همه‌ی ابیات، «نمایش کامل شعر» را انتخاب کن.</p></div>
+  <div class="game"><h4>🔎 چطور فال پیدا کنم؟</h4><p>در کادر جست‌وجو، کلمه‌ای از شعر یا تعبیر را بنویس. نتیجه‌های موجود نمایش داده می‌شوند؛ با انتخاب هر نتیجه همان فال باز می‌شود.</p></div>
+  <div class="game"><h4>💌 چطور دوست دعوت کنم؟</h4><p>به بخش «دوستان» برو، اسم دوستت را اضافه کن یا لینک دعوت را به اشتراک بگذار. در نسخه‌ی فعلی فهرست دوستان روی همین مرورگر ذخیره می‌شود.</p></div>
+  <div class="game"><h4>⭐ ستاره‌ها چطور کار می‌کنند؟</h4><p>با کامل کردن مرحله‌های بازی و اضافه کردن دوست، ستاره‌ی آزمایشی می‌گیری. امتیازها در همین مرورگر ذخیره می‌شوند و بین دستگاه‌ها همگام نیستند.</p></div>
+  <div class="game"><h4>🎮 بازی‌ها چطور کار می‌کنند؟</h4><p>از بخش بازی‌ها یک مسابقه را شروع کن، جواب بده یا کارت‌های همسان را پیدا کن. بعد از کامل کردن هر بازی، جایزه‌ی آن فقط یک بار به حسابت اضافه می‌شود.</p></div>
+  <div class="game"><h4>👤 حساب کاربری</h4><p>در «حساب من» می‌توانی نام نمایشی را ذخیره کنی و تعداد ستاره‌ها و دوستانت را ببینی. این نسخه حساب آنلاین و رمز عبور ندارد.</p></div>
+ </div>
+ <p class="muted">نکته: برای استفاده از اشتراک‌گذاری، مرورگر باید اجازه‌ی اشتراک‌گذاری بدهد؛ در غیر این صورت متن دعوت یا فال کپی می‌شود.</p>
+</section>
+<section id="account" class="panel">
+ <h3>👤 حساب کاربری</h3><p class="muted">برای این نمونه، نام نمایشی روی همین دستگاه ذخیره می‌شود؛ ورود امن و حساب آنلاین در نسخه‌ی نهایی به سرور نیاز دارد.</p>
+ <div class="field"><label for="displayName">اسم نمایشی تو</label><input id="displayName" maxlength="35" placeholder="مثلاً: یلدا دوست" /></div>
+ <div class="actions"><button class="primary" onclick="saveAccount()">ذخیره حساب</button><button class="secondary" onclick="resetDemo()">پاک کردن اطلاعات آزمایشی</button></div>
+ <p class="muted" id="accountStats"></p>
+</section>
+<footer>ساخته‌شده با عشق به شب یلدا 🍉 · نسخه‌ی نمایشی HTML / CSS / JavaScript<br>فال‌ها برای سرگرمی و حال خوب هستند.</footer>
+</div>
+<div class="toast" id="toast"></div>
+<script>
+const fortunes=[
+ {poem:"یوسف گمگشته بازآید به کنعان، غم مخور\nکلبهٔ احزان شود روزی گلستان، غم مخور",meaning:"اگر این روزها منتظر خبری خوب یا بهتر شدن شرایطی هستی، ناامید نشو. با صبر و امید، فرصت‌های تازه‌ای پیش رویت قرار می‌گیرند.",art:"🌹"},
+ {poem:"دوش وقت سحر از غصه نجاتم دادند\nو اندر آن ظلمت شب آب حیاتم دادند",meaning:"پس از یک دوره‌ی نگرانی، آرامش و روشنایی می‌تواند از راه برسد. به نشانه‌های کوچک امید توجه کن و قدم بعدی را با دلگرمی بردار.",art:"🕯️"},
+ {poem:"رسید مژده که ایام غم نخواهد ماند\nچنان نماند و چنین نیز هم نخواهد ماند",meaning:"هیچ حالی همیشگی نیست. اگر چیزی مطابق میلت پیش نرفته، فرصت تغییر وجود دارد. انعطاف‌پذیر بمان و به روزهای بهتر فکر کن.",art:"🌙"},
+ {poem:"بر سر آنم که گر ز دست برآید\nدست به کاری زنم که غصه سرآید",meaning:"وقت آن است که به جای نگرانی، یک قدم کوچک و عملی برداری. کمک خواستن و شروع کردن، خودش بخشی از راه حل است.",art:"⭐"},
+ {poem:"صلاح کار کجا و من خراب کجا\nببین تفاوت ره کز کجاست تا به کجا",meaning:"برای رسیدن به خواسته‌ات، مسیر و اولویت‌هایت را دوباره بررسی کن. لازم نیست همه‌چیز یک‌شبه درست شود؛ آرام و پیوسته جلو برو.",art:"🍃"},
+ {poem:"دلا دیدی که آن فرزانه فرزند\nچه دید اندر خم این طاق رنگین",meaning:"دنیا پر از تجربه‌های تازه است. با کنجکاوی و فروتنی از اتفاق‌های اطرافت یاد بگیر و برای کشف مسیرهای نو آماده باش.",art:"📚"}
+];
+let state={name:localStorage.getItem('yalda_name')||'',stars:Number(localStorage.getItem('yalda_stars')||0),friends:JSON.parse(localStorage.getItem('yalda_friends')||'[]'),played:JSON.parse(localStorage.getItem('yalda_played')||'[]')};
+const fa=n=>String(n).replace(/\d/g,d=>'۰۱۲۳۴۵۶۷۸۹'[d]);
+function persist(){localStorage.setItem('yalda_name',state.name);localStorage.setItem('yalda_stars',state.stars);localStorage.setItem('yalda_friends',JSON.stringify(state.friends));localStorage.setItem('yalda_played',JSON.stringify(state.played));updateUI()}
+function updateUI(){document.getElementById('starCount').textContent=fa(state.stars);document.getElementById('userLabel').textContent=state.name||'ورود / ثبت‌نام';document.getElementById('displayName').value=state.name;document.getElementById('friendTotal').textContent=fa(state.friends.length)+' دوست';document.getElementById('accountStats').textContent=`⭐ ستاره‌ها: ${fa(state.stars)} · 💌 دوستان: ${fa(state.friends.length)}`}
+function showPanel(id){document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('active',p.id===id));document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('selected',b.dataset.panel===id));if(id==='account')updateUI();if(id==='games')document.getElementById('gameStats').textContent='ستاره‌ها: '+fa(state.stars)+' · بازی‌های تکمیل‌شده: '+fa(state.played.length);document.getElementById(id).scrollIntoView({behavior:'smooth',block:'nearest'})}
+function toast(msg){const t=document.getElementById('toast');t.textContent=msg;t.style.display='block';clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>t.style.display='none',2400)}
+function getFortune(){const who=document.getElementById('forWhom').value.trim()||'خودم';const f=fortunes[Math.floor(Math.random()*fortunes.length)];renderFortune(f,who)}
+function renderFortune(f,who='خودم'){
+ const box=document.getElementById('fortuneResult');
+ const lines=f.poem.split('\n');const preview=lines.slice(0,2).join('\n');
+ box.innerHTML=`<div class="fortune-wrap"><div class="fortune-card" id="shareCard">
+ <div class="fortune-art">${f.art} 🍎</div><h4>فال حافظ برای ${escapeHTML(who)}</h4>
+ <h4 style="margin-top:18px">✨ تعبیر فال</h4><div class="meaning">${f.meaning}</div>
+ <p style="color:#a77b38;margin:18px 0 8px">✦ ❧ ✦</p>
+ <h4>📜 شعر فال</h4><div class="poem-preview">${escapeHTML(preview)}</div>
+ <div class="poem-full" id="fullPoem">${escapeHTML(f.poem)}</div>
+ <button class="expand-poem" id="expandPoemBtn" onclick="toggleFullPoem()">نمایش کامل شعر ⬇</button>
+ <p style="font-size:11px;color:#a58a7d;margin-top:18px">یلدا فال · شبی پر از امید</p></div>
+ <div><h3>🍉 فال تو آماده‌ست</h3><p class="muted">اول تعبیر فال را بخوان، بعد اگر خواستی متن کامل شعر ثبت‌شده را باز کن.</p>
+ <div class="fortune-actions"><button onclick="downloadFortune()">⬇️ دانلود عکس فال</button><button onclick="shareFortune()">↗️ اشتراک‌گذاری</button></div></div></div>`;
+ box.scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+function toggleFullPoem(){
+ const poem=document.getElementById('fullPoem'),btn=document.getElementById('expandPoemBtn');
+ if(!poem||!btn)return;
+ const opened=poem.classList.toggle('open');
+ btn.textContent=opened?'بستن شعر کامل ⬆':'نمایش کامل شعر ⬇';
+}
+function normalizePersian(t){return (t||'').toLowerCase().replace(/[يى]/g,'ی').replace(/ك/g,'ک').replace(/[ۀة]/g,'ه').replace(/[\u064B-\u065F\u0670]/g,'').replace(/[ـ‌]/g,' ').replace(/\s+/g,' ').trim()}
+function searchFortunes(){
+ const q=normalizePersian(document.getElementById('fortuneSearch').value);
+ const out=document.getElementById('fortuneSearchResults');
+ if(!q){out.innerHTML='<p class="muted">برای پیدا کردن شعر، کلمه‌ای از آن را جست‌وجو کن.</p>';return}
+ const matches=fortunes.map((f,i)=>({...f,index:i})).filter(f=>normalizePersian(f.poem+' '+f.meaning).includes(q));
+ if(!matches.length){out.innerHTML='<p class="muted">چیزی در فال‌های فعلی پیدا نشد. املای دیگری امتحان کن.</p>';return}
+ out.innerHTML=matches.map(f=>`<button class="search-result" onclick="openSearchedFortune(${f.index})"><b>فال ${fa(f.index+1)}</b><br>${escapeHTML(f.poem.split('\n').slice(0,2).join(' · '))}</button>`).join('');
+}
+function openSearchedFortune(index){const who=document.getElementById('forWhom').value.trim()||'خودم';renderFortune(fortunes[index],who)}
+function escapeHTML(s){return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function downloadFortune(){const card=document.getElementById('shareCard');if(!card)return;const text=card.innerText;const c=document.createElement('canvas');c.width=1000;c.height=1250;const x=c.getContext('2d');const g=x.createLinearGradient(0,0,1000,1250);g.addColorStop(0,'#fff8e8');g.addColorStop(1,'#f3dfd1');x.fillStyle=g;x.fillRect(0,0,1000,1250);x.strokeStyle='#c89c55';x.lineWidth=8;x.strokeRect(35,35,930,1180);x.textAlign='center';x.direction='rtl';x.fillStyle='#8d2440';x.font='bold 62px sans-serif';x.fillText('🍉 یلدا فال 🍎',500,145);x.fillStyle='#9a6b36';x.font='bold 34px sans-serif';x.fillText('فال حافظ',500,230);const lines=text.split('\n').map(s=>s.trim()).filter(Boolean);let y=340;x.fillStyle='#4d2838';x.font='bold 35px sans-serif';for(const line of lines){if(y>900)break;const chunks=wrapText(x,line,29,850);chunks.forEach(ch=>{x.fillText(ch,500,y);y+=58})}x.fillStyle='#9b7a62';x.font='26px sans-serif';x.fillText('شب یلدات پر از شادی و امید',500,1110);const a=document.createElement('a');a.download='yalda-fal.png';a.href=c.toDataURL('image/png');a.click();toast('عکس فال دانلود شد 🍉')}
+function wrapText(ctx,text,maxChars,maxWidth){let words=text.split(' '),lines=[],line='';for(const w of words){let test=line?line+' '+w:w;if(ctx.measureText(test).width>maxWidth&&line){lines.push(line);line=w}else line=test}if(line)lines.push(line);return lines}
+async function shareFortune(){const text=document.getElementById('shareCard')?.innerText||'فال یلدایی من در یلدا فال 🍉';if(navigator.share){try{await navigator.share({title:'فال یلدایی من',text})}catch(e){}}else if(navigator.clipboard){await navigator.clipboard.writeText(text);toast('متن فال کپی شد؛ می‌تونی برای دوستت بفرستی')}else toast('امکان اشتراک‌گذاری در این مرورگر فعال نیست')}
+function addFriend(){const input=document.getElementById('friendName'),name=input.value.trim();if(!name){toast('اول اسم دوستت رو بنویس');return}if(state.friends.includes(name)){toast('این دوست قبلاً اضافه شده!');return}state.friends.push(name);state.stars+=2;input.value='';persist();renderFriends();toast('دوستت اضافه شد؛ ۲ ستاره گرفتی ⭐')}
+function renderFriends(){const el=document.getElementById('friendList');el.innerHTML=state.friends.length?state.friends.map((n,i)=>`<div class="friend"><span>💚 ${escapeHTML(n)}</span><span>دوست یلدایی · ${fa(i+1)}</span></div>`).join(''):'<p class="muted">هنوز دوستی اضافه نکردی.</p>'}
+async function shareInvite(){const url=location.href;const msg='🍉 بیا توی یلدا فال! فال حافظ بگیر و بازی‌های یلدایی انجام بده: '+url;if(navigator.share){try{await navigator.share({title:'دعوت به یلدا فال',text:msg})}catch(e){}}else if(navigator.clipboard){await navigator.clipboard.writeText(msg);toast('متن دعوت کپی شد')}else toast('لینک سایت رو از نوار آدرس کپی کن')}
+
+const quizQuestions=[
+ {q:'شب یلدا در کدام ماه است؟',a:['آذر','دی','بهمن'],c:0},
+ {q:'کدام میوه نماد معروف شب یلداست؟',a:['هندوانه','موز','آناناس'],c:0},
+ {q:'برای فال شب یلدا معمولاً سراغ کدام شاعر می‌رویم؟',a:['فردوسی','حافظ','مولانا'],c:1},
+ {q:'یلدا به معنی چیست؟',a:['طلوع خورشید','زایش و تولد','جشن بهار'],c:1}
+];
+let quizIndex=0,quizScore=0,memoryCards=[],memoryOpen=[],memoryMatched=[],wordCurrent=null;
+function awardGame(id){if(state.played.includes(id)){toast('جایزه‌ی این بازی رو قبلاً گرفتی ⭐');return false}state.played.push(id);state.stars+=2;persist();toast('آفرین! ۲ ستاره گرفتی ⭐');return true}
+function startQuiz(){quizIndex=0;quizScore=0;renderQuiz()}
+function renderQuiz(){
+ const area=document.getElementById('quizArea');
+ if(quizIndex>=quizQuestions.length){area.innerHTML=`<p><b>مسابقه تموم شد!</b><br>امتیاز تو: ${fa(quizScore)} از ${fa(quizQuestions.length)}</p><button onclick="startQuiz()">دوباره بازی کن</button>`;if(quizScore>=3)awardGame('quiz');return}
+ const q=quizQuestions[quizIndex];
+ area.innerHTML=`<p><b>سؤال ${fa(quizIndex+1)} از ${fa(quizQuestions.length)}</b><br>${q.q}</p>${q.a.map((a,i)=>`<button style="display:block;width:100%;margin:6px 0;text-align:right" onclick="chooseQuiz(${i})">${['الف','ب','ج'][i]}) ${a}</button>`).join('')}`;
+}
+function chooseQuiz(i){const q=quizQuestions[quizIndex];if(i===q.c){quizScore++;toast('درسته! 👏')}else toast('این یکی درست نبود؛ بریم سؤال بعدی');quizIndex++;renderQuiz()}
+function startMemory(){
+ const symbols=['🍉','🍎','🌙','⭐','🕯️','📜'];memoryCards=[...symbols,...symbols].sort(()=>Math.random()-.5);
+ memoryOpen=[];memoryMatched=[];renderMemory();
+}
+function renderMemory(){
+ const area=document.getElementById('memoryArea');
+ if(memoryMatched.length===memoryCards.length){area.innerHTML='<p><b>همه جفت‌ها رو پیدا کردی! 🏆</b></p><button onclick="startMemory()">دوباره بازی کن</button>';awardGame('memory');return}
+ area.innerHTML=`<p class="muted">جفت‌ها: ${fa(memoryMatched.length/2)} از ${fa(memoryCards.length/2)}</p><div style="display:grid;grid-template-columns:repeat(4,1fr);gap:6px">${memoryCards.map((v,i)=>`<button style="min-height:48px;border-radius:10px;background:${memoryMatched.includes(i)?'#dff3e6':'#401326'};color:${memoryMatched.includes(i)?'#17634a':'white'};font-size:22px" ${memoryMatched.includes(i)||memoryOpen.includes(i)?'disabled':''} onclick="flipMemory(${i})">${memoryMatched.includes(i)||memoryOpen.includes(i)?v:'❔'}</button>`).join('')}</div>`;
+}
+function flipMemory(i){
+ if(memoryOpen.length>=2||memoryMatched.includes(i)||memoryOpen.includes(i))return;
+ memoryOpen.push(i);renderMemory();
+ if(memoryOpen.length===2){
+  if(memoryCards[memoryOpen[0]]===memoryCards[memoryOpen[1]]){memoryMatched.push(...memoryOpen);memoryOpen=[];setTimeout(renderMemory,250)}
+  else{setTimeout(()=>{memoryOpen=[];renderMemory()},850)}
+ }
+}
+const wordBank=[{w:'هندوانه',scr:'ه ن ا و د ن ه'},{w:'انار',scr:'ر ا ن ا'},{w:'حافظ',scr:'ظ ح ف ا'},{w:'زمستان',scr:'ن س ا م ز ت'}];
+function startWord(){wordCurrent=wordBank[Math.floor(Math.random()*wordBank.length)];document.getElementById('wordArea').innerHTML=`<p>این حروف رو مرتب کن: <b style="font-size:20px;letter-spacing:3px">${wordCurrent.scr}</b></p><input id="wordAnswer" placeholder="جوابت رو بنویس..." style="width:100%;padding:10px;border:1px solid #eadbd7;border-radius:10px;margin-bottom:8px"><button onclick="checkWord()">بررسی جواب</button>`}
+function checkWord(){const val=(document.getElementById('wordAnswer').value||'').replace(/\s/g,'');if(val===wordCurrent.w){document.getElementById('wordArea').innerHTML='<p><b>آفرین! درست حدس زدی 🎉</b></p><button onclick="startWord()">کلمه‌ی بعدی</button>';awardGame('word')}else toast('هنوز درست نیست؛ دوباره امتحان کن!')}
+
+function saveAccount(){const name=document.getElementById('displayName').value.trim();if(!name){toast('یه اسم برای حسابت بنویس');return}state.name=name;persist();toast('اسم نمایشی ذخیره شد 🌟')}
+function resetDemo(){if(!confirm('اطلاعات آزمایشی این مرورگر پاک شود؟'))return;localStorage.removeItem('yalda_name');localStorage.removeItem('yalda_stars');localStorage.removeItem('yalda_friends');localStorage.removeItem('yalda_played');state={name:'',stars:0,friends:[],played:[]};persist();renderFriends();toast('اطلاعات آزمایشی پاک شد')}
+updateUI();renderFriends();
+</script>
+</body>
+</html>
